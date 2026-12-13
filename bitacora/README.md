@@ -48,3 +48,4 @@ mueve nunca.
 | Mes | Fichero |
 |---|---|
 | septiembre de 2026 | [`2026/09-septiembre.md`](2026/09-septiembre.md) |
+| diciembre de 2026 | [`2026/12-diciembre.md`](2026/12-diciembre.md) |
